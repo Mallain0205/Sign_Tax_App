@@ -1,0 +1,3 @@
+runWizard();
+loadList();
+onModeChange();
