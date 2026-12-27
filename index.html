@@ -6,11 +6,11 @@
   <title>แอปวัดขนาด & คำนวณภาษีป้าย เพื่อประชาชน</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
   <link rel="manifest" href="manifest.webmanifest" />
   <meta name="theme-color" content="#1e3a8a" />
-  <link rel="icon" href="icons/icon-192.png" />
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="icon" href="assets/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
 </head>
 <body>
 
@@ -27,6 +27,7 @@
   </div>
 
   <header>
+    <button type="button" id="installBtn" class="install-btn" hidden>📲 ติดตั้งแอปลงเครื่อง</button>
     <h1>📏 แอปวัดป้าย & คำนวณภาษีป้าย</h1>
     <p>ถ่ายภาพ → วัดขนาดเป็นเมตร/ซม. → คำนวณภาษี (ไม่ต้องมีวัตถุอ้างอิงก็วัดได้)</p>
   </header>
@@ -404,12 +405,18 @@
     </div>
   </div>
 
-  <script src="js/accessibility.js"></script>
-  <script src="js/tabs.js"></script>
-  <script src="js/camera.js"></script>
-  <script src="js/measure.js"></script>
-  <script src="js/tax.js"></script>
-  <script src="js/main.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/tabs.js"></script>
+  <script src="assets/js/camera.js"></script>
+  <script src="assets/js/measure.js"></script>
+  <script src="assets/js/tax.js"></script>
+  <dialog id="installHelp" class="install-help">
+    <h2>วิธีติดตั้งแอป</h2>
+    <p id="installSteps"></p>
+    <form method="dialog"><button>ปิด</button></form>
+  </dialog>
+  <script src="assets/js/install.js"></script>
+  <script src="assets/js/main.js"></script>
   <script>
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
   </script>
