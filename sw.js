@@ -1,6 +1,6 @@
 // เปลี่ยนเลขเวอร์ชันทุกครั้งที่ออกรุ่นใหม่
-const CACHE = 'sign-tax-v1.0.0';
-const FILES = ["./", "index.html", "css/styles.css", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "js/accessibility.js", "js/tabs.js", "js/camera.js", "js/measure.js", "js/tax.js", "js/main.js"];
+const CACHE = 'sign-tax-v1.0.5';
+const FILES = ["./", "index.html", "assets/css/styles.css", "manifest.webmanifest", "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/js/accessibility.js", "assets/js/tabs.js", "assets/js/camera.js", "assets/js/measure.js", "assets/js/tax.js", "assets/js/install.js", "assets/js/main.js"];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));

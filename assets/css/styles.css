@@ -302,3 +302,10 @@ body.high-contrast th { background: #333; color: #ffff00; }
   body.print-list #tab-calc .card:not(#listCard) { display: none !important; }
   body.print-list #listCard { border: none; box-shadow: none; }
 }
+
+/* ---------- ปุ่มติดตั้งแอป ---------- */
+.install-btn { display: block; margin: 0 auto 12px; min-height: 48px; padding: 10px 24px; border: 2px solid #1e3a8a; border-radius: 999px; background: #fbbf24; color: #111827; font: inherit; font-weight: 700; cursor: pointer; }
+.install-btn[hidden] { display: none; }
+.install-help { max-width: min(90vw, 420px); border: 2px solid #1e3a8a; border-radius: 12px; padding: 20px; color: #111827; background: #fff; white-space: pre-line; }
+.install-help button { min-height: 44px; padding: 8px 24px; font: inherit; }
+@media print { .install-btn { display: none; } }
