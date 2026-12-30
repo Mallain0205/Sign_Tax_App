@@ -1,8 +1,21 @@
 {
   "name": "sign-tax-app",
-  "version": "1.0.5",
+  "version": "1.0.7",
   "private": true,
+  "type": "module",
   "scripts": {
-    "start": "node scripts/serve.js"
+    "start": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "6.4.1",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1"
   }
 }

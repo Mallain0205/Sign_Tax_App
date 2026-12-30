@@ -1,7 +1,9 @@
+import { byId } from './dom';
+
 // ---------- ติดตั้งเป็นแอป (PWA) ----------
 (function () {
-  const btn = document.getElementById('installBtn');
-  const installed = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const btn = byId('installBtn');
+  const installed = window.matchMedia('(display-mode: standalone)').matches || (navigator as any).standalone === true;
   if (installed) return;
   btn.hidden = false;
 
@@ -28,7 +30,7 @@
       promptEvent = null;
       return;
     }
-    document.getElementById('installSteps').textContent = steps();
-    document.getElementById('installHelp').showModal();
+    byId('installSteps').textContent = steps();
+    byId('installHelp').showModal();
   });
 })();

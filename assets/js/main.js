@@ -1,3 +1,0 @@
-runWizard();
-loadList();
-onModeChange();
