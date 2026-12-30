@@ -3,9 +3,9 @@
 แนะนำ **PWA** (เว็บที่ติดตั้งเป็นแอปได้) ใช้โค้ดชุดเดียว โปรเจกต์นี้ใส่ไฟล์ที่จำเป็นไว้แล้ว
 
 ## ขั้นที่ 1: เผยแพร่ด้วย GitHub Pages (ฟรีสำหรับ repository สาธารณะ)
-1. อัปโค้ดตาม README
-2. ที่ GitHub ไป Settings > Pages > Deploy from a branch เลือก `main` และ `/ (root)`
-3. รอสักครู่ จะได้ลิงก์ `https://USERNAME.github.io/sign-tax-app/`
+1. อัปโค้ดขึ้น GitHub
+2. ที่ GitHub ไป Settings > Pages > ที่ Source เลือก **GitHub Actions** (ระบบจะ build และเผยแพร่เมื่อ push เข้า `main`)
+3. รอสักครู่ จะได้ลิงก์ `https://mallain0205.github.io/Sign_Tax_App/`
 4. ทำ QR code ของลิงก์ไว้แจก
 
 ## ขั้นที่ 2: วิธีติดตั้งสำหรับผู้ใช้
@@ -26,7 +26,7 @@
 - [ ] บันทึกรูป พิมพ์ และคัดลอกสรุปได้ในโหมดแอป
 
 ## ออกรุ่นใหม่
-แก้โค้ด > เปลี่ยนเลข `CACHE` ใน `sw.js` > commit, tag, push
+แก้โค้ด > `npm version <เลข> --no-git-tag-version` > commit, merge เข้า `main`, tag, push
 
 ## ถ้าต้องการขึ้นร้านแอป (ภายหลัง)
 - **Android:** ใช้ [PWABuilder](https://www.pwabuilder.com) แปลงลิงก์เป็นแพ็กเกจ Google Play มีค่าสมัครครั้งเดียว 25 ดอลลาร์

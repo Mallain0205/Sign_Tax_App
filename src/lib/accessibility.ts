@@ -1,5 +1,7 @@
+import { byId } from './dom';
+
 // ---------- Accessibility (Font, Contrast, TTS) ----------
-function setFontSize(size, btn) {
+export function setFontSize(size, btn) {
   document.body.classList.remove('font-large', 'font-xlarge');
   if (size === 'large') document.body.classList.add('font-large');
   if (size === 'xlarge') document.body.classList.add('font-xlarge');
@@ -7,12 +9,12 @@ function setFontSize(size, btn) {
   btn.classList.add('active');
 }
 
-function toggleContrast(btn) {
+export function toggleContrast(btn) {
   document.body.classList.toggle('high-contrast');
   btn.classList.toggle('active');
 }
 
-function speak(text) {
+export function speak(text) {
   if (!('speechSynthesis' in window)) {
     alert('เบราว์เซอร์นี้ไม่รองรับระบบอ่านออกเสียง');
     return;
@@ -24,6 +26,6 @@ function speak(text) {
   window.speechSynthesis.speak(utter);
 }
 
-function stopSpeech() {
+export function stopSpeech() {
   if ('speechSynthesis' in window) window.speechSynthesis.cancel();
 }
